@@ -1,0 +1,30 @@
+.login-container{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+}
+
+.login-img{
+    padding: 5rem;
+    width: 80%;
+}
+.login-form{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.login-form form{
+    display: grid;
+    gap: 1rem;
+    width: 50%;
+}
+.login-form form input{
+    padding: 0.5rem;
+    border-radius: 0.5rem;
+    border: 1px solid #ccc;
+    width: 100%;
+    box-shadow: 2px 4px rgba(0, 0, 0, 0.1);
+}

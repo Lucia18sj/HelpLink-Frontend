@@ -1,0 +1,36 @@
+.skill{
+    background-color: #41CDF0;
+    color: white;
+    text-align: center;
+    height: 300px;
+    width: 200px;
+    flex: 0 0 calc((100% - 0rem) / 4);
+    scroll-snap-align: start;
+    align-content: center;
+    scroll-snap-align: start;
+}
+.skill h5{
+    line-height: 300px;
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+@media (max-width: 480px) {
+    .skill {
+        flex: 0 0 calc((100% - 0.5rem) / 2);
+        scroll-snap-align: start;
+    }
+    .skill h5 {
+        line-height: 150px;
+        font-size: 1.5rem;
+    }
+}
+@media (min-width: 481px) and (max-width: 768px) {
+    .skill {
+        height: 200px;
+        flex: 0 0 calc((100% - 2rem) / 3);
+    }
+    .skill h5 {
+        line-height: 200px;
+        font-size: 2rem;
+    }
+}

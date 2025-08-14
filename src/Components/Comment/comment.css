@@ -1,0 +1,49 @@
+.comment{
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    scroll-snap-align: start;
+}
+.image{
+    width: 200px;
+    height: 200px;
+}
+.comment-text{
+    text-align: center;
+}
+.comment .name{
+    font-weight: bold;
+    font-size: larger;
+    margin-left: 10px;
+    color: #3CDCF0;
+}
+.location{
+    color: #005073;
+    margin-left: 10px;
+    font-size: 1rem;
+}
+
+@media (max-width: 480px) {
+    .comment{
+        width: 150px;
+        height: 150px;
+        scroll-snap-align: start;
+    }
+    .image{
+        width: 85px;
+        height: 85px;
+    }
+    .comment .name{
+        font-weight: bold;
+        font-size: 0.7rem;
+        color: var(--color-darkBlue);
+        margin-left: 5px;
+    }
+    .description{
+        font-size: 0.7rem;
+    }
+    .location{
+        font-size: 0.5rem;
+        margin-left: 5px;
+    }
+}
